@@ -1,0 +1,950 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		033121512EBC099900896902 /* IOSApp5 Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 033121502EBC099900896902 /* IOSApp5 Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0331213B2EBC099900896902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 033121252EBC099800896902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0331212C2EBC099800896902;
+			remoteInfo = IOSApp5;
+		};
+		033121452EBC099900896902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 033121252EBC099800896902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0331212C2EBC099800896902;
+			remoteInfo = IOSApp5;
+		};
+		033121522EBC099900896902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 033121252EBC099800896902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0331214F2EBC099900896902;
+			remoteInfo = "IOSApp5 Watch App";
+		};
+		033121602EBC099A00896902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 033121252EBC099800896902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0331214F2EBC099900896902;
+			remoteInfo = "IOSApp5 Watch App";
+		};
+		0331216A2EBC099A00896902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 033121252EBC099800896902 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0331214F2EBC099900896902;
+			remoteInfo = "IOSApp5 Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		033121762EBC099A00896902 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				033121512EBC099900896902 /* IOSApp5 Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0331212D2EBC099800896902 /* IOSApp5.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IOSApp5.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0331213A2EBC099900896902 /* IOSApp5Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IOSApp5Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		033121442EBC099900896902 /* IOSApp5UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IOSApp5UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		033121502EBC099900896902 /* IOSApp5 Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IOSApp5 Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0331215F2EBC099A00896902 /* IOSApp5 Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "IOSApp5 Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		033121692EBC099A00896902 /* IOSApp5 Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "IOSApp5 Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0331212F2EBC099800896902 /* IOSApp5 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IOSApp5;
+			sourceTree = "<group>";
+		};
+		0331213D2EBC099900896902 /* IOSApp5Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IOSApp5Tests;
+			sourceTree = "<group>";
+		};
+		033121472EBC099900896902 /* IOSApp5UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IOSApp5UITests;
+			sourceTree = "<group>";
+		};
+		033121542EBC099900896902 /* IOSApp5 Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "IOSApp5 Watch App";
+			sourceTree = "<group>";
+		};
+		033121622EBC099A00896902 /* IOSApp5 Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "IOSApp5 Watch AppTests";
+			sourceTree = "<group>";
+		};
+		0331216C2EBC099A00896902 /* IOSApp5 Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "IOSApp5 Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0331212A2EBC099800896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121372EBC099900896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121412EBC099900896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331214D2EBC099900896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331215C2EBC099A00896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121662EBC099A00896902 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		033121242EBC099800896902 = {
+			isa = PBXGroup;
+			children = (
+				0331212F2EBC099800896902 /* IOSApp5 */,
+				0331213D2EBC099900896902 /* IOSApp5Tests */,
+				033121472EBC099900896902 /* IOSApp5UITests */,
+				033121542EBC099900896902 /* IOSApp5 Watch App */,
+				033121622EBC099A00896902 /* IOSApp5 Watch AppTests */,
+				0331216C2EBC099A00896902 /* IOSApp5 Watch AppUITests */,
+				0331212E2EBC099800896902 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0331212E2EBC099800896902 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0331212D2EBC099800896902 /* IOSApp5.app */,
+				0331213A2EBC099900896902 /* IOSApp5Tests.xctest */,
+				033121442EBC099900896902 /* IOSApp5UITests.xctest */,
+				033121502EBC099900896902 /* IOSApp5 Watch App.app */,
+				0331215F2EBC099A00896902 /* IOSApp5 Watch AppTests.xctest */,
+				033121692EBC099A00896902 /* IOSApp5 Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0331212C2EBC099800896902 /* IOSApp5 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 033121772EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5" */;
+			buildPhases = (
+				033121292EBC099800896902 /* Sources */,
+				0331212A2EBC099800896902 /* Frameworks */,
+				0331212B2EBC099800896902 /* Resources */,
+				033121762EBC099A00896902 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				033121532EBC099900896902 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0331212F2EBC099800896902 /* IOSApp5 */,
+			);
+			name = IOSApp5;
+			packageProductDependencies = (
+			);
+			productName = IOSApp5;
+			productReference = 0331212D2EBC099800896902 /* IOSApp5.app */;
+			productType = "com.apple.product-type.application";
+		};
+		033121392EBC099900896902 /* IOSApp5Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0331217A2EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5Tests" */;
+			buildPhases = (
+				033121362EBC099900896902 /* Sources */,
+				033121372EBC099900896902 /* Frameworks */,
+				033121382EBC099900896902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0331213C2EBC099900896902 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0331213D2EBC099900896902 /* IOSApp5Tests */,
+			);
+			name = IOSApp5Tests;
+			packageProductDependencies = (
+			);
+			productName = IOSApp5Tests;
+			productReference = 0331213A2EBC099900896902 /* IOSApp5Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		033121432EBC099900896902 /* IOSApp5UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0331217D2EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5UITests" */;
+			buildPhases = (
+				033121402EBC099900896902 /* Sources */,
+				033121412EBC099900896902 /* Frameworks */,
+				033121422EBC099900896902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				033121462EBC099900896902 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				033121472EBC099900896902 /* IOSApp5UITests */,
+			);
+			name = IOSApp5UITests;
+			packageProductDependencies = (
+			);
+			productName = IOSApp5UITests;
+			productReference = 033121442EBC099900896902 /* IOSApp5UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		0331214F2EBC099900896902 /* IOSApp5 Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 033121732EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch App" */;
+			buildPhases = (
+				0331214C2EBC099900896902 /* Sources */,
+				0331214D2EBC099900896902 /* Frameworks */,
+				0331214E2EBC099900896902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				033121542EBC099900896902 /* IOSApp5 Watch App */,
+			);
+			name = "IOSApp5 Watch App";
+			packageProductDependencies = (
+			);
+			productName = "IOSApp5 Watch App";
+			productReference = 033121502EBC099900896902 /* IOSApp5 Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0331215E2EBC099A00896902 /* IOSApp5 Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 033121802EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch AppTests" */;
+			buildPhases = (
+				0331215B2EBC099A00896902 /* Sources */,
+				0331215C2EBC099A00896902 /* Frameworks */,
+				0331215D2EBC099A00896902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				033121612EBC099A00896902 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				033121622EBC099A00896902 /* IOSApp5 Watch AppTests */,
+			);
+			name = "IOSApp5 Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "IOSApp5 Watch AppTests";
+			productReference = 0331215F2EBC099A00896902 /* IOSApp5 Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		033121682EBC099A00896902 /* IOSApp5 Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 033121832EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch AppUITests" */;
+			buildPhases = (
+				033121652EBC099A00896902 /* Sources */,
+				033121662EBC099A00896902 /* Frameworks */,
+				033121672EBC099A00896902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0331216B2EBC099A00896902 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0331216C2EBC099A00896902 /* IOSApp5 Watch AppUITests */,
+			);
+			name = "IOSApp5 Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "IOSApp5 Watch AppUITests";
+			productReference = 033121692EBC099A00896902 /* IOSApp5 Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		033121252EBC099800896902 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					0331212C2EBC099800896902 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					033121392EBC099900896902 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0331212C2EBC099800896902;
+					};
+					033121432EBC099900896902 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0331212C2EBC099800896902;
+					};
+					0331214F2EBC099900896902 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					0331215E2EBC099A00896902 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0331214F2EBC099900896902;
+					};
+					033121682EBC099A00896902 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0331214F2EBC099900896902;
+					};
+				};
+			};
+			buildConfigurationList = 033121282EBC099800896902 /* Build configuration list for PBXProject "IOSApp5" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 033121242EBC099800896902;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0331212E2EBC099800896902 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0331212C2EBC099800896902 /* IOSApp5 */,
+				033121392EBC099900896902 /* IOSApp5Tests */,
+				033121432EBC099900896902 /* IOSApp5UITests */,
+				0331214F2EBC099900896902 /* IOSApp5 Watch App */,
+				0331215E2EBC099A00896902 /* IOSApp5 Watch AppTests */,
+				033121682EBC099A00896902 /* IOSApp5 Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0331212B2EBC099800896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121382EBC099900896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121422EBC099900896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331214E2EBC099900896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331215D2EBC099A00896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121672EBC099A00896902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		033121292EBC099800896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121362EBC099900896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121402EBC099900896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331214C2EBC099900896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0331215B2EBC099A00896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		033121652EBC099A00896902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0331213C2EBC099900896902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0331212C2EBC099800896902 /* IOSApp5 */;
+			targetProxy = 0331213B2EBC099900896902 /* PBXContainerItemProxy */;
+		};
+		033121462EBC099900896902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0331212C2EBC099800896902 /* IOSApp5 */;
+			targetProxy = 033121452EBC099900896902 /* PBXContainerItemProxy */;
+		};
+		033121532EBC099900896902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0331214F2EBC099900896902 /* IOSApp5 Watch App */;
+			targetProxy = 033121522EBC099900896902 /* PBXContainerItemProxy */;
+		};
+		033121612EBC099A00896902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0331214F2EBC099900896902 /* IOSApp5 Watch App */;
+			targetProxy = 033121602EBC099A00896902 /* PBXContainerItemProxy */;
+		};
+		0331216B2EBC099A00896902 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0331214F2EBC099900896902 /* IOSApp5 Watch App */;
+			targetProxy = 0331216A2EBC099A00896902 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		033121712EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		033121722EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		033121742EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IOSApp5;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = project1.IOSApp4.IOSApp5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		033121752EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IOSApp5;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = project1.IOSApp4.IOSApp5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		033121782EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IOSApp5;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		033121792EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IOSApp5;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0331217B2EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOSApp5.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOSApp5";
+			};
+			name = Debug;
+		};
+		0331217C2EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOSApp5.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOSApp5";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0331217E2EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IOSApp5;
+			};
+			name = Debug;
+		};
+		0331217F2EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = project1.IOSApp4.IOSApp5UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IOSApp5;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		033121812EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "project1.IOSApp4.IOSApp5-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOSApp5 Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOSApp5 Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		033121822EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "project1.IOSApp4.IOSApp5-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOSApp5 Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOSApp5 Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		033121842EBC099A00896902 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "project1.IOSApp4.IOSApp5-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "IOSApp5 Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		033121852EBC099A00896902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "project1.IOSApp4.IOSApp5-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "IOSApp5 Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		033121282EBC099800896902 /* Build configuration list for PBXProject "IOSApp5" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033121712EBC099A00896902 /* Debug */,
+				033121722EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		033121732EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033121742EBC099A00896902 /* Debug */,
+				033121752EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		033121772EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033121782EBC099A00896902 /* Debug */,
+				033121792EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0331217A2EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0331217B2EBC099A00896902 /* Debug */,
+				0331217C2EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0331217D2EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0331217E2EBC099A00896902 /* Debug */,
+				0331217F2EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		033121802EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033121812EBC099A00896902 /* Debug */,
+				033121822EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		033121832EBC099A00896902 /* Build configuration list for PBXNativeTarget "IOSApp5 Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033121842EBC099A00896902 /* Debug */,
+				033121852EBC099A00896902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 033121252EBC099800896902 /* Project object */;
+}
